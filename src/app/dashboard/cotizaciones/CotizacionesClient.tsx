@@ -117,8 +117,8 @@ const COTIZACIONES: Cotizacion[] = [
   {
     id: 'imperhousing',
     nombre: 'ImperHousing',
-    descripcion: 'Mantenimiento mayor de fachadas — 7,262 m²',
-    montoConIva: 1800697.14,
+    descripcion: 'Mantenimiento mayor de fachadas — 4,170 m²',
+    montoConIva: 1033999.87,
     logo: '/cotizaciones/logo-imperhousing.png',
     color: '#16A34A',
     pdfCotizacion: '/cotizaciones/cotizacion-imperhousing.pdf',
