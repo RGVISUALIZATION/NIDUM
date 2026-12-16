@@ -45,7 +45,9 @@ const NAV_ITEMS: NavItem[] = [
   { href: '/dashboard/reservations',   label: 'Áreas comunes',  icon: CalendarDays },
   { href: '/dashboard/maintenance',    label: 'Mantenimiento',  icon: Wrench },
   { href: '/dashboard/egresos',        label: 'Egresos',        icon: TrendingDown,    adminOnly: true },
-  { href: '/dashboard/transparency',   label: 'Transparencia',  icon: ScrollText },
+  // Oculta temporalmente para vecinos mientras se capturan los egresos de oct-dic 2026.
+  // Para volver a mostrarla a todos, quitar `adminOnly: true`.
+  { href: '/dashboard/transparency',   label: 'Transparencia',  icon: ScrollText,      adminOnly: true },
   { href: '/dashboard/cotizaciones',   label: 'Cotizaciones',   icon: Paintbrush },
   { href: '/dashboard/avisos',         label: 'Avisos',         icon: Megaphone },
 ]
