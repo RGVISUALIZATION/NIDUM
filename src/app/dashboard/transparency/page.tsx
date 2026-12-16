@@ -11,6 +11,10 @@ export default async function TransparencyPage({ searchParams }: { searchParams:
   const { data: { user } } = await supabase.auth.getUser()
   if (!user) redirect('/login')
 
+  // Temporal: solo admin mientras se capturan los egresos pendientes (ver Sidebar).
+  const { data: profile } = await supabase.from('profiles').select('role').eq('id', user.id).single()
+  if (profile?.role !== 'admin') redirect('/dashboard')
+
   const params = await searchParams
   const now = new Date()
   const selectedYear = parseInt(params.year ?? String(now.getFullYear()))
